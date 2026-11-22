@@ -56,7 +56,7 @@ cloudLibrary sensors for
   - [Features](#features)
   - [Table of contents](#table-of-contents)
   - [Installation](#installation)
-    - [Using HACS (recommended)](#using-hacs-recommended)
+    - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
   - [Configuration](#configuration)
   - [Contributions are welcome!](#contributions-are-welcome)
