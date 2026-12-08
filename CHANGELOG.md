@@ -1,5 +1,29 @@
 # Changelog
 
+## [v1.1.2](https://github.com/geertmeersman/cloudlibrary/tree/v1.1.2) (2026-12-08)
+
+[Full Changelog](https://github.com/geertmeersman/cloudlibrary/compare/v1.1.1...v1.1.2)
+
+**Merged pull requests:**
+
+- fix: replace deprecated UNDEFINED with Undefined from homeassistant.helpers.typing [\#175](https://github.com/geertmeersman/cloudlibrary/pull/175) ([geertmeersman](https://github.com/geertmeersman))
+- ci: combine PR workflows into single pr.yml [\#174](https://github.com/geertmeersman/cloudlibrary/pull/174) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove redundant DISCORD\_WEBHOOK from step-level env [\#173](https://github.com/geertmeersman/cloudlibrary/pull/173) ([geertmeersman](https://github.com/geertmeersman))
+- fix: use env var for Discord webhook conditional [\#172](https://github.com/geertmeersman/cloudlibrary/pull/172) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove Discord references from README [\#171](https://github.com/geertmeersman/cloudlibrary/pull/171) ([geertmeersman](https://github.com/geertmeersman))
+- chore: skip Discord notification if webhook secret is not set [\#170](https://github.com/geertmeersman/cloudlibrary/pull/170) ([geertmeersman](https://github.com/geertmeersman))
+- fix: add maintainer badges and full changelog link to release template [\#169](https://github.com/geertmeersman/cloudlibrary/pull/169) ([geertmeersman](https://github.com/geertmeersman))
+- fix: get version from draft release instead of semver-action [\#168](https://github.com/geertmeersman/cloudlibrary/pull/168) ([geertmeersman](https://github.com/geertmeersman))
+- fix: let release-drafter determine version via semver-increment, remove semver-action [\#167](https://github.com/geertmeersman/cloudlibrary/pull/167) ([geertmeersman](https://github.com/geertmeersman))
+- fix: add Release prefix to release name template [\#166](https://github.com/geertmeersman/cloudlibrary/pull/166) ([geertmeersman](https://github.com/geertmeersman))
+- fix: migrate release-drafter to new format, remove deprecated version-resolver [\#165](https://github.com/geertmeersman/cloudlibrary/pull/165) ([geertmeersman](https://github.com/geertmeersman))
+- fix: add semver-increment patch to Maintenance and Documentation categories [\#164](https://github.com/geertmeersman/cloudlibrary/pull/164) ([geertmeersman](https://github.com/geertmeersman))
+- chore: only trigger release drafter on custom\_components changes [\#162](https://github.com/geertmeersman/cloudlibrary/pull/162) ([geertmeersman](https://github.com/geertmeersman))
+- chore: update release drafter template, remove beta release and dev-current workflows [\#161](https://github.com/geertmeersman/cloudlibrary/pull/161) ([geertmeersman](https://github.com/geertmeersman))
+- feat: add workflow to auto-label PRs without custom\_components changes as skip-changelog [\#160](https://github.com/geertmeersman/cloudlibrary/pull/160) ([geertmeersman](https://github.com/geertmeersman))
+- docs: add downloads \(latest release\) badge to README [\#159](https://github.com/geertmeersman/cloudlibrary/pull/159) ([geertmeersman](https://github.com/geertmeersman))
+- chore\(release\): implement fallback version calculation for empty semv… [\#158](https://github.com/geertmeersman/cloudlibrary/pull/158) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v1.1.1](https://github.com/geertmeersman/cloudlibrary/tree/v1.1.1) (2026-10-20)
 
 [Full Changelog](https://github.com/geertmeersman/cloudlibrary/compare/v1.1.0...v1.1.1)
