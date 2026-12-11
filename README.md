@@ -1,4 +1,4 @@
-<img src="https://github.com/geertmeersman/cloudlibrary/raw/main/images/brand/logo.png"
+<img src="https://github.com/geertmeersman/cloudlibrary/raw/main/custom_components/cloudlibrary/brand/logo.png"
      alt="cloudLibrary"
      align="right"
      style="width: 200px;margin-right: 10px;" />
