@@ -23,6 +23,7 @@ A Home Assistant integration to monitor your **cloudLibrary** digital library ac
 
 [![MIT License](https://img.shields.io/github/license/geertmeersman/cloudlibrary?style=flat-square)](https://github.com/geertmeersman/cloudlibrary/blob/master/LICENSE)
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=cloudlibrary&category=integration)
 
 [![GitHub Issues](https://img.shields.io/github/issues/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/issues)
@@ -50,8 +51,6 @@ A Home Assistant integration to monitor your **cloudLibrary** digital library ac
   - [Configuration](#configuration)
   - [Contributions are welcome!](#contributions-are-welcome)
   - [Troubleshooting](#troubleshooting)
-    - [Enable debug logging](#enable-debug-logging)
-    - [Disable debug logging and download logs](#disable-debug-logging-and-download-logs)
   - [Lovelace examples](#lovelace-examples)
 
 ## Sensors
@@ -107,20 +106,7 @@ Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTIN
 
 ## Troubleshooting
 
-### Enable Debug Logging
-
-1. Go to **Settings > Devices & Services**.
-2. Click the three dots for the cloudLibrary integration.
-3. Select **Enable Debug Logging**.
-
-![Enable Debug Logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/enable-debug-logging.gif)
-
-### Disable Debug Logging & Download Logs
-
-1. Follow the same steps as enabling, but select **Disable Debug Logging**.
-2. You will be prompted to download the log file. Please provide this when reporting issues.
-
-![Disable Debug Logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/disable-debug-logging.gif)
+→ Full troubleshooting guide: [docs/troubleshooting.md](docs/troubleshooting.md)
 
 ---
 
