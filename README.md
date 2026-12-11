@@ -1,60 +1,49 @@
 <img src="https://github.com/geertmeersman/cloudlibrary/raw/main/custom_components/cloudlibrary/brand/logo.png"
      alt="cloudLibrary"
      align="right"
-     style="width: 200px;margin-right: 10px;" />
+     style="width: 200px; margin-right: 10px;" />
 
 # cloudLibrary for Home Assistant
 
-A Home Assistant integration to monitor cloudLibrary
+A Home Assistant integration to monitor your **cloudLibrary** digital library account.
 
 ## Features
 
-cloudLibrary sensors for
-
-- current(): Fetches the current patron items.
-- history(): Retrieves the patron's borrowing history.
-- holds(): Retrieves the patron's holds.
-- saved(): Retrieves the patron's saved items.
-- featured(): Retrieves the patron's featured items.
-- email(): Retrieves the patron's email settings.
-- notifications(): Retrieves patron notifications (unread or archived).
+- 📚 Current borrowed items
+- 📖 Borrowing history
+- 🔖 Holds & saved items
+- ⭐ Featured items
+- 📧 Email settings
+- 🔔 Notifications (unread & archived)
 
 ---
 
-<!-- [START BADGES] -->
-<!-- Please keep comment here to allow auto update -->
-
-[![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
-[![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
+[![Maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
+[![Buy me an Omer](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
 
 [![MIT License](https://img.shields.io/github/license/geertmeersman/cloudlibrary?style=flat-square)](https://github.com/geertmeersman/cloudlibrary/blob/master/LICENSE)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=cloudlibrary&category=integration)
 
-[![Open your Home Assistant instance and open the repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=cloudlibrary&category=integration)
-
-[![GitHub issues](https://img.shields.io/github/issues/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/issues)
-[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/geertmeersman/cloudlibrary.svg)](http://isitmaintained.com/project/geertmeersman/cloudlibrary)
-[![Percentage of issues still open](http://isitmaintained.com/badge/open/geertmeersman/cloudlibrary.svg)](http://isitmaintained.com/project/geertmeersman/cloudlibrary)
+[![GitHub Issues](https://img.shields.io/github/issues/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/issues)
+[![Resolve Time](http://isitmaintained.com/badge/resolution/geertmeersman/cloudlibrary.svg)](http://isitmaintained.com/project/geertmeersman/cloudlibrary)
+[![Open Issues](http://isitmaintained.com/badge/open/geertmeersman/cloudlibrary.svg)](http://isitmaintained.com/project/geertmeersman/cloudlibrary)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](https://github.com/geertmeersman/cloudlibrary/pulls)
 
-[![Hacs and Hassfest validation](https://github.com/geertmeersman/cloudlibrary/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/cloudlibrary/actions/workflows/validate.yml)
+[![Validation Status](https://github.com/geertmeersman/cloudlibrary/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/cloudlibrary/actions/workflows/validate.yml)
 [![Python](https://img.shields.io/badge/Python-FFD43B?logo=python)](https://github.com/geertmeersman/cloudlibrary/search?l=python)
-
-[![manifest version](https://img.shields.io/github/manifest-json/v/geertmeersman/cloudlibrary/master?filename=custom_components%2Fcloudlibrary%2Fmanifest.json)](https://github.com/geertmeersman/cloudlibrary)
-[![github release](https://img.shields.io/github/v/release/geertmeersman/cloudlibrary?logo=github)](https://github.com/geertmeersman/cloudlibrary/releases)
-[![github release date](https://img.shields.io/github/release-date/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/releases)
+[![Latest Release](https://img.shields.io/github/v/release/geertmeersman/cloudlibrary?logo=github)](https://github.com/geertmeersman/cloudlibrary/releases)
 [![Downloads (latest release)](https://img.shields.io/github/downloads/geertmeersman/cloudlibrary/latest/total)](https://github.com/geertmeersman/cloudlibrary/releases/latest)
-[![github last-commit](https://img.shields.io/github/last-commit/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/commits)
-[![github contributors](https://img.shields.io/github/contributors/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/graphs/contributors)
-[![github commit activity](https://img.shields.io/github/commit-activity/y/geertmeersman/cloudlibrary?logo=github)](https://github.com/geertmeersman/cloudlibrary/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/geertmeersman/cloudlibrary)](https://github.com/geertmeersman/cloudlibrary/commits)
 
-<!-- [END BADGES] -->
+---
 
 ## Table of contents
 
 - [cloudLibrary for Home Assistant](#cloudlibrary-for-home-assistant)
   - [Features](#features)
   - [Table of contents](#table-of-contents)
+  - [Sensors](#sensors)
   - [Installation](#installation)
     - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
@@ -64,6 +53,18 @@ cloudLibrary sensors for
     - [Enable debug logging](#enable-debug-logging)
     - [Disable debug logging and download logs](#disable-debug-logging-and-download-logs)
   - [Lovelace examples](#lovelace-examples)
+
+## Sensors
+
+| Sensor | Description |
+|--------|-------------|
+| `current` | Current borrowed items (details as attributes) |
+| `history` | Borrowing history (details as attributes) |
+| `holds` | Active holds (details as attributes) |
+| `saved` | Saved items (details as attributes) |
+| `featured` | Featured items (details as attributes) |
+| `email` | Email notification settings |
+| `notifications` | Unread and archived notifications |
 
 ## Installation
 
@@ -77,47 +78,51 @@ cloudLibrary sensors for
 
 1. Simply search for `cloudLibrary` in the Home Assistant Marketplace and install it easily.
 2. Restart Home Assistant
-3. Add the 'cloudLibrary' integration via HA Settings > 'Devices and Services' > 'Integrations'
-4. Provide your Robonect account details
+3. Go to **Settings > Devices & Services > Integrations** and add `cloudLibrary`.
+4. Enter your cloudLibrary credentials.
 
-### Manual
+### Manual Installation
 
-1. Copy the `custom_components/cloudlibrary` directory of this repository as `config/custom_components/cloudlibrary` in your Home Assistant installation.
-2. Restart Home Assistant
-3. Add the 'cloudLibrary' integration via HA Settings > 'Devices and Services' > 'Integrations'
-4. Provide your cloudLibrary account details
+1. Copy the `custom_components/cloudlibrary` directory to `config/custom_components/cloudlibrary` in your Home Assistant setup.
+2. Restart Home Assistant.
+3. Follow steps 3 and 4 from the Marketplace installation.
 
-This integration will set up the following platforms.
-
-| Platform       | Description                               |
-| -------------- | ----------------------------------------- |
-| `cloudlibrary` | Home Assistant component for cloudLibrary |
+---
 
 ## Configuration
 
-The integration needs 3 inputs:
+The integration requires 3 inputs:
 
-- barcode: Your cloudLibrary login
-- pin: Your cloudLibrary password
-- library id: Your cloudLibrary ID (this you can fetch from the url when you connect to the website: https://ebook.yourcloudlibrary.com/library/< HERE YOU FIND THE LIBRARY ID >/mybooks/current)
+- **Barcode**: Your cloudLibrary login barcode
+- **PIN**: Your cloudLibrary PIN
+- **Library ID**: Found in the URL when logged in: `https://ebook.yourcloudlibrary.com/library/<LIBRARY_ID>/mybooks/current`
 
-## Contributions are welcome!
+---
 
-If you want to contribute to this please read the [Contribution guidelines](CONTRIBUTING.md)
+## Contributions
+
+Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) before submitting a PR.
+
+---
 
 ## Troubleshooting
 
-### Enable debug logging
+### Enable Debug Logging
 
-To enable debug logging, go to Settings -> Devices & Services and then click the triple dots for the cloudLibrary integration and click Enable Debug Logging.
+1. Go to **Settings > Devices & Services**.
+2. Click the three dots for the cloudLibrary integration.
+3. Select **Enable Debug Logging**.
 
-![enable-debug-logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/enable-debug-logging.gif)
+![Enable Debug Logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/enable-debug-logging.gif)
 
-### Disable debug logging and download logs
+### Disable Debug Logging & Download Logs
 
-Once you enable debug logging, you ideally need to make the error happen. Run your automation, change up your device or whatever was giving you an error and then come back and disable Debug Logging. Disabling debug logging is the same as enabling, but now you will see Disable Debug Logging. After you disable debug logging, it will automatically prompt you to download your log file. Please provide this logfile.
+1. Follow the same steps as enabling, but select **Disable Debug Logging**.
+2. You will be prompted to download the log file. Please provide this when reporting issues.
 
-![disable-debug-logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/disable-debug-logging.gif)
+![Disable Debug Logging](https://raw.githubusercontent.com/geertmeersman/cloudlibrary/main/images/screenshots/disable-debug-logging.gif)
+
+---
 
 ## Lovelace examples
 
