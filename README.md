@@ -49,7 +49,7 @@ A Home Assistant integration to monitor your **cloudLibrary** digital library ac
     - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
   - [Configuration](#configuration)
-  - [Contributions are welcome!](#contributions-are-welcome)
+  - [Contributions](#contributions)
   - [Troubleshooting](#troubleshooting)
   - [Lovelace examples](#lovelace-examples)
 
@@ -107,6 +107,12 @@ Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTIN
 ## Troubleshooting
 
 → Full troubleshooting guide: [docs/troubleshooting.md](docs/troubleshooting.md)
+
+---
+
+## License
+
+[MIT](LICENSE) © [Geert Meersman](https://github.com/geertmeersman)
 
 ---
 
