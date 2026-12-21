@@ -80,18 +80,21 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Unload a config entry."""
 
-    # Unload the platforms first
     if unload_ok := await hass.config_entries.async_unload_platforms(entry, PLATFORMS):
+        # Close client cleanly
+        coordinator: CloudLibraryDataUpdateCoordinator = hass.data[DOMAIN][
+            entry.entry_id
+        ]["coordinator"]
+        await coordinator.client.client_close()
+
+        # Remove from hass.data
         hass.data[DOMAIN].pop(entry.entry_id)
 
-        # Define blocking file operations
+        # Cleanup storage files in executor
         def remove_storage_files():
             storage = Path(f"{hass.config.path(STORAGE_DIR)}/{DOMAIN}/{entry.entry_id}")
-            storage.unlink(missing_ok=True)  # Unlink (delete) the storage file
-
+            storage.unlink(missing_ok=True)
             storage_dir = Path(f"{hass.config.path(STORAGE_DIR)}/{DOMAIN}")
-            # If the directory exists and is empty, remove it
-            # If the directory exists and is empty, remove it
             if storage_dir.is_dir():
                 try:
                     if not any(storage_dir.iterdir()):
@@ -99,10 +102,15 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
                 except Exception as e:
                     _LOGGER.warning(f"Could not remove directory {storage_dir}: {e}")
 
-        # Offload the file system operations to a thread
         await hass.async_add_executor_job(remove_storage_files)
 
     return unload_ok
+
+
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Remove a config entry and clean up stored data."""
+    store = Store(hass, 1, f"{DOMAIN}/{entry.entry_id}")
+    await store.async_remove()
 
 
 class CloudLibraryDataUpdateCoordinator(DataUpdateCoordinator):
