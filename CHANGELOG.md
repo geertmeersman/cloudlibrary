@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.1.3](https://github.com/geertmeersman/cloudlibrary/tree/v1.1.3) (2026-12-21)
+
+[Full Changelog](https://github.com/geertmeersman/cloudlibrary/compare/v1.1.2...v1.1.3)
+
+**Merged pull requests:**
+
+- fix: add async\_remove\_entry to clean up store when config entry is deleted [\#178](https://github.com/geertmeersman/cloudlibrary/pull/178) ([geertmeersman](https://github.com/geertmeersman))
+- fix: set minimum HA version 2026.12.0 in manifest, remove VERSION file [\#176](https://github.com/geertmeersman/cloudlibrary/pull/176) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v1.1.2](https://github.com/geertmeersman/cloudlibrary/tree/v1.1.2) (2026-12-08)
 
 [Full Changelog](https://github.com/geertmeersman/cloudlibrary/compare/v1.1.1...v1.1.2)
